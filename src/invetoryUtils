@@ -46,6 +46,7 @@ public class invetoryUtils {
                 else
                 {
                     add.amount = itemsToAddLeft;
+                    itemsToAddLeft=- itemsToAddLeft;
                 }
                 
                 Game.invetory.add(add);
