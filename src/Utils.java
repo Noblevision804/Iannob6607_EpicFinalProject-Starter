@@ -63,4 +63,13 @@ public class Utils {
             System.out.println("Input cannot be empty. Please try again.");
         }
     }
+    public static boolean readNonEmptyBool(Scanner input, String prompt) {
+        while (true) {
+            System.out.print(prompt);
+            boolean value = input.nextBoolean();
+
+            return value;
+
+        }
+    }
 }
