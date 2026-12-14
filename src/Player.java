@@ -6,9 +6,10 @@
  * - Add more fields later such as health, score, inventory, gold, energy, or rank.
  * - Keep fields private and use getters/setters where appropriate.
  */
-public class Player {
+public class Player { 
 
     private String name;
+    private ClassType playerClass;
     private int level;
     private GameMode gameMode;
 
@@ -29,6 +30,10 @@ public class Player {
 
     public int getLevel() {
         return level;
+    }
+
+    public ClassType getPlayerClass() {
+        return playerClass;
     }
 
     public GameMode getGameMode() {
